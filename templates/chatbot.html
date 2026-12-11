@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Ayurvedic Chatbot | AyurSutra{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <div class="container">
+        <h1>AyurSutra Educational Chatbot</h1>
+        <p>
+            Ask questions about the Three Doshas, medicinal plants, or yoga.
+            Powered by our local SQLite knowledge base (no external paid APIs).
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container chatbot-layout">
+        <!-- Left Panel: Predefined Questions from SQLite -->
+        <aside class="card preset-panel">
+            <h2>Quick Questions</h2>
+            <p class="muted-text">Click any question below to ask the chatbot immediately:</p>
+            <div class="preset-list">
+                {% for item in preset_questions %}
+                <button type="button" class="preset-btn" data-question="{{ item['question'] }}">
+                    <span class="preset-cat">{{ item['category'] }}</span>
+                    <span>{{ item['question'] }}</span>
+                </button>
+                {% endfor %}
+            </div>
+        </aside>
+
+        <!-- Right Panel: Chat Window -->
+        <div class="card chat-panel">
+            <div class="chat-header">
+                <div>
+                    <h2>AyurSutra Assistant</h2>
+                    <span class="chat-status">● Ready to help with Ayurvedic learning</span>
+                </div>
+                <button type="button" id="clearChatBtn" class="btn btn-small btn-secondary">Clear Chat</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages" aria-live="polite">
+                <div class="chat-bubble bot-bubble">
+                    <strong>AyurSutra Bot:</strong> Namaste! Ask me anything about Ayurveda, Vata/Pitta/Kapha,
+                    medicinal plants (like Tulsi, Ashwagandha, Neem, Turmeric), or Yoga &amp; Pranayama.
+                    <div class="bubble-note">Educational information only — not medical advice.</div>
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input-form">
+                <label for="chatInput" class="sr-only">Type your Ayurveda question</label>
+                <input type="text" id="chatInput" placeholder="Type your question here (e.g., What are the benefits of Tulsi?)..." autocomplete="off" required>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}

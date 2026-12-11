@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Kapha Dosha - Earth and Water Elements">
+  <defs>
+    <linearGradient id="kaphaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f0e6"/>
+      <stop offset="100%" stop-color="#d7e4d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="160" rx="14" fill="url(#kaphaBg)"/>
+  <circle cx="120" cy="80" r="54" fill="#ffffff" fill-opacity="0.72" stroke="#2f5d3a" stroke-width="2"/>
+  <!-- Grounded Earth Mountain -->
+  <path d="M72 106 L106 54 L132 92 L148 70 L172 106 Z" fill="#5b7a5e"/>
+  <path d="M106 54 L120 75 L106 72 L96 80 Z" fill="#f6f1e6"/>
+  <!-- Calm Water Waves -->
+  <path d="M70 114 Q95 106 120 114 T170 114" fill="none" stroke="#2f5d3a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M82 124 Q101 118 120 124 T158 124" fill="none" stroke="#8b6b4a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Leaf sprout -->
+  <path d="M120 44 C128 34, 140 36, 138 46 C136 53, 126 52, 120 44 Z" fill="#3d7a4a"/>
+</svg>

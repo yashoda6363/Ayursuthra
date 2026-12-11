@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="Ayurveda Lotus and Herbal Mortar Illustration">
+  <defs>
+    <radialGradient id="sunGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#f5e7c4"/>
+      <stop offset="100%" stop-color="#f3efe4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="260" rx="20" fill="#f7f2e7"/>
+  <circle cx="160" cy="115" r="105" fill="url(#sunGlow)"/>
+  <circle cx="160" cy="115" r="78" fill="none" stroke="#c8b393" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- Sacred Lotus Petals -->
+  <path d="M160 44 C178 72, 178 106, 160 124 C142 106, 142 72, 160 44 Z" fill="#2f5d3a"/>
+  <path d="M160 124 C132 114, 114 90, 120 62 C142 74, 154 96, 160 124 Z" fill="#467a51"/>
+  <path d="M160 124 C188 114, 206 90, 200 62 C178 74, 166 96, 160 124 Z" fill="#467a51"/>
+  <path d="M160 124 C122 124, 96 108, 94 84 C118 88, 140 104, 160 124 Z" fill="#6b966e"/>
+  <path d="M160 124 C198 124, 224 108, 226 84 C202 88, 180 104, 160 124 Z" fill="#6b966e"/>
+  <!-- Ayurvedic Bowl / Mortar -->
+  <path d="M112 142 H208 C206 176, 186 196, 160 196 C134 196, 114 176, 112 142 Z" fill="#8b6b4a"/>
+  <rect x="134" y="194" width="52" height="10" rx="5" fill="#6e5135"/>
+  <!-- Pestle -->
+  <path d="M174 142 L202 104" stroke="#b68d5c" stroke-width="11" stroke-linecap="round"/>
+  <!-- Decorative leaves -->
+  <circle cx="88" cy="176" r="6" fill="#467a51" fill-opacity="0.35"/>
+  <circle cx="232" cy="176" r="6" fill="#467a51" fill-opacity="0.35"/>
+</svg>

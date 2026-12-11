@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block title %}Home | AyurSutra – Smart Ayurvedic Knowledge and Wellness Portal{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <span class="badge">Indian Knowledge System (IKS)</span>
+            <h1>AyurSutra – Smart Ayurvedic Knowledge and Wellness Portal</h1>
+            <p class="hero-subtitle">
+                Discover timeless Ayurvedic wisdom in a simple, interactive format. Explore the
+                Three Doshas, traditional medicinal plants, yoga practices, and discover your Prakriti balance.
+            </p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('questionnaire') }}" class="btn btn-primary">Take Dosha Quiz</a>
+                <a href="{{ url_for('plants') }}" class="btn btn-secondary">Explore Medicinal Plants</a>
+                <a href="{{ url_for('chatbot') }}" class="btn btn-outline">Ask Ayurvedic Chatbot</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="{{ url_for('static', filename='images/hero-ayurveda.svg') }}" alt="AyurSutra Ayurvedic Lotus and Mortar">
+        </div>
+    </div>
+</section>
+
+<!-- Introduction to Ayurveda & IKS -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Ayurveda &amp; the Indian Knowledge System</h2>
+            <p>Understanding holistic living through India's classical wellness heritage</p>
+        </div>
+
+        <div class="intro-grid">
+            <div class="card intro-card">
+                <h3>What is Ayurveda?</h3>
+                <p>
+                    The Sanskrit word <strong>Ayurveda</strong> combines <em>Ayur</em> (life) and <em>Veda</em> (knowledge or science).
+                    Originating over 5,000 years ago in India, Ayurveda teaches that true wellness comes from harmony
+                    between the body, mind, senses, and nature.
+                </p>
+            </div>
+            <div class="card intro-card">
+                <h3>Connection with IKS</h3>
+                <p>
+                    Under the <strong>Indian Knowledge System (IKS)</strong>, classical texts such as the
+                    <em>Charaka Samhita</em> and <em>Sushruta Samhita</em> preserve sustainable principles of
+                    nutrition, medicinal plants, daily routines (<em>Dinacharya</em>), and mindful living.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portal Features Overview -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2>Explore AyurSutra Features</h2>
+            <p>Everything you need for an interactive introduction to Ayurvedic wellness</p>
+        </div>
+
+        <div class="card-grid three-col">
+            <a href="{{ url_for('doshas') }}" class="card feature-card">
+                <span class="feature-icon">🌬️🔥💧</span>
+                <h3>Three Doshas</h3>
+                <p>Learn about Vata, Pitta, and Kapha—their natural elements, physical traits, and balancing tips.</p>
+                <span class="card-link">Learn More →</span>
+            </a>
+
+            <a href="{{ url_for('questionnaire') }}" class="card feature-card">
+                <span class="feature-icon">📝</span>
+                <h3>Dosha Questionnaire</h3>
+                <p>Answer 10 easy multiple-choice questions to find your dominant Dosha for educational insight.</p>
+                <span class="card-link">Start Quiz →</span>
+            </a>
+
+            <a href="{{ url_for('plants') }}" class="card feature-card">
+                <span class="feature-icon">🌱</span>
+                <h3>Medicinal Plants</h3>
+                <p>Browse 12 traditional Indian herbs including Tulsi, Ashwagandha, Neem, Turmeric, and Amla.</p>
+                <span class="card-link">View Plants →</span>
+            </a>
+
+            <a href="{{ url_for('chatbot') }}" class="card feature-card">
+                <span class="feature-icon">💬</span>
+                <h3>Ayurvedic Chatbot</h3>
+                <p>Click predefined questions or type your own questions about Doshas, herbs, and yoga.</p>
+                <span class="card-link">Open Chatbot →</span>
+            </a>
+
+            <a href="{{ url_for('yoga') }}" class="card feature-card">
+                <span class="feature-icon">🧘</span>
+                <h3>Yoga &amp; Wellness</h3>
+                <p>Explore beginner-friendly yoga poses, Pranayama breathing, meditation, and daily habits.</p>
+                <span class="card-link">Explore Yoga →</span>
+            </a>
+
+            <a href="{{ url_for('about') }}" class="card feature-card">
+                <span class="feature-icon">📜</span>
+                <h3>About AyurSutra</h3>
+                <p>Read about the educational mission of this portal and its alignment with IKS goals.</p>
+                <span class="card-link">Read About Us →</span>
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

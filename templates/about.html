@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}About Us | AyurSutra{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <div class="container">
+        <h1>About AyurSutra &amp; Indian Knowledge System</h1>
+        <p>Preserving classical Ayurvedic wisdom through simple, accessible web technology.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="card-grid two-col">
+            <div class="card about-card">
+                <h2>Purpose of AyurSutra</h2>
+                <p>
+                    <strong>AyurSutra – Smart Ayurvedic Knowledge and Wellness Portal</strong> is an educational
+                    web application created to introduce students and lifelong learners to the foundational concepts
+                    of Ayurveda in a clear, interactive, and beginner-friendly format.
+                </p>
+                <p>
+                    Instead of dense texts alone, AyurSutra organizes key knowledge—the Three Doshas,
+                    traditional medicinal plants, Yoga &amp; Dinacharya, a self-awareness quiz, and an
+                    interactive Q&amp;A chatbot—into one clean portal.
+                </p>
+            </div>
+
+            <div class="card about-card">
+                <h2>Connection with Indian Knowledge System (IKS)</h2>
+                <p>
+                    The <strong>Indian Knowledge System (IKS)</strong> initiative encourages academic study and
+                    digital preservation of India's rich scientific, cultural, and wellness traditions.
+                </p>
+                <p>
+                    Ayurveda is one of the pillars of IKS—rooted in preventive health, harmony with nature,
+                    sustainable use of medicinal flora, and mind-body balance alongside Yoga.
+                </p>
+            </div>
+        </div>
+
+        <div class="card tech-card">
+            <h2>Technology Stack &amp; Architecture (College Project Overview)</h2>
+            <div class="card-grid three-col">
+                <div class="mini-box">
+                    <h4>Frontend</h4>
+                    <p>Clean semantic <strong>HTML5</strong>, responsive <strong>CSS3</strong> (Ayurvedic green, cream &amp; light brown palette), and vanilla <strong>JavaScript</strong>.</p>
+                </div>
+                <div class="mini-box">
+                    <h4>Backend</h4>
+                    <p>Lightweight <strong>Python Flask</strong> server handling page routes, quiz scoring storage, and chatbot keyword matching.</p>
+                </div>
+                <div class="mini-box">
+                    <h4>Database</h4>
+                    <p>Built-in <strong>SQLite</strong> database (<code>ayursutra.db</code>) storing medicinal plants, chatbot Q&amp;As, and quiz results.</p>
+                </div>
+            </div>
+            <div class="alert-banner" style="margin-top: 1.5rem; margin-bottom: 0;">
+                <strong>Academic &amp; Educational Note:</strong> AyurSutra is strictly an educational portal.
+                It does not offer medical diagnosis, prescriptions, or clinical treatment.
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

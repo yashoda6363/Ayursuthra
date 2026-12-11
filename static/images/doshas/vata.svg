@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Vata Dosha - Air and Space Elements">
+  <defs>
+    <linearGradient id="vataBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3efe4"/>
+      <stop offset="100%" stop-color="#e3eadf"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="160" rx="14" fill="url(#vataBg)"/>
+  <circle cx="120" cy="80" r="54" fill="#ffffff" fill-opacity="0.7" stroke="#5b7a5e" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Swirling air currents -->
+  <path d="M55 68 C85 48, 125 48, 152 62 C170 72, 165 88, 148 88 C136 88, 132 78, 142 73" fill="none" stroke="#2f5d3a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M48 92 C86 82, 134 108, 174 88 C188 81, 186 64, 172 64" fill="none" stroke="#6f8f72" stroke-width="3" stroke-linecap="round"/>
+  <path d="M72 110 C102 104, 130 120, 158 110" fill="none" stroke="#8b6b4a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Space stars/dots -->
+  <circle cx="80" cy="44" r="3" fill="#8b6b4a"/>
+  <circle cx="176" cy="46" r="2.5" fill="#2f5d3a"/>
+  <circle cx="64" cy="116" r="2.5" fill="#2f5d3a"/>
+</svg>

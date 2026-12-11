@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Pitta Dosha - Fire and Water Elements">
+  <defs>
+    <linearGradient id="pittaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8efe2"/>
+      <stop offset="100%" stop-color="#efe0cb"/>
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#b85d28"/>
+      <stop offset="100%" stop-color="#e39d3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="160" rx="14" fill="url(#pittaBg)"/>
+  <circle cx="120" cy="80" r="54" fill="#ffffff" fill-opacity="0.72" stroke="#b85d28" stroke-width="2"/>
+  <!-- Sun rays -->
+  <g stroke="#d4892a" stroke-width="2.5" stroke-linecap="round">
+    <line x1="120" y1="16" x2="120" y2="26"/>
+    <line x1="120" y1="134" x2="120" y2="144"/>
+    <line x1="56" y1="80" x2="66" y2="80"/>
+    <line x1="174" y1="80" x2="184" y2="80"/>
+  </g>
+  <!-- Sacred Fire Flame -->
+  <path d="M120 34 C142 58, 152 76, 146 98 C142 114, 132 122, 120 122 C108 122, 98 114, 94 98 C88 76, 98 58, 120 34 Z" fill="url(#flameGrad)"/>
+  <path d="M120 62 C131 76, 136 88, 132 103 C129 112, 125 117, 120 117 C115 117, 111 112, 108 103 C104 88, 109 76, 120 62 Z" fill="#f7d47c"/>
+  <!-- Gentle water wave beneath -->
+  <path d="M78 126 Q98 118 120 126 T162 126" fill="none" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

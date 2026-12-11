@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+
+{% block title %}Dosha Questionnaire | AyurSutra{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <div class="container">
+        <h1>Interactive Dosha Questionnaire</h1>
+        <p>Answer 10 simple questions about your natural tendencies to discover your dominant Dosha.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <!-- Educational Disclaimer Banner -->
+        <div class="alert-banner">
+            <strong>Educational Notice:</strong> This questionnaire is designed strictly for
+            <strong>educational and self-awareness purposes</strong> based on traditional Ayurvedic concepts.
+            It is <strong>not a medical diagnosis</strong>.
+        </div>
+
+        <form id="doshaQuizForm" class="quiz-container">
+            <div class="card quiz-name-card">
+                <label for="userName"><strong>Your Name (Optional, saved with result in SQLite):</strong></label>
+                <input type="text" id="userName" name="userName" placeholder="e.g., Aarav Sharma" maxlength="60">
+            </div>
+
+            <!-- Question 1 -->
+            <div class="card question-card">
+                <h3>1. How would you describe your natural body frame?</h3>
+                <label class="option-label"><input type="radio" name="q1" value="Vata"> Slim, light, and finds it hard to gain weight</label>
+                <label class="option-label"><input type="radio" name="q1" value="Pitta"> Medium, athletic, and well-proportioned</label>
+                <label class="option-label"><input type="radio" name="q1" value="Kapha"> Broad, sturdy, and gains weight easily</label>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="card question-card">
+                <h3>2. How does your skin usually feel?</h3>
+                <label class="option-label"><input type="radio" name="q2" value="Vata"> Dry, thin, or cool to the touch</label>
+                <label class="option-label"><input type="radio" name="q2" value="Pitta"> Warm, sensitive, or slightly oily</label>
+                <label class="option-label"><input type="radio" name="q2" value="Kapha"> Smooth, soft, thick, and naturally hydrated</label>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="card question-card">
+                <h3>3. What is your typical appetite and digestion like?</h3>
+                <label class="option-label"><input type="radio" name="q3" value="Vata"> Irregular—sometimes hungry, sometimes forget to eat</label>
+                <label class="option-label"><input type="radio" name="q3" value="Pitta"> Strong and sharp—feel irritable if a meal is delayed</label>
+                <label class="option-label"><input type="radio" name="q3" value="Kapha"> Steady but slow—can skip a meal comfortably</label>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="card question-card">
+                <h3>4. Which weather do you usually dislike the most?</h3>
+                <label class="option-label"><input type="radio" name="q4" value="Vata"> Cold, windy, and dry weather</label>
+                <label class="option-label"><input type="radio" name="q4" value="Pitta"> Very hot, humid, or sunny weather</label>
+                <label class="option-label"><input type="radio" name="q4" value="Kapha"> Damp, chilly, and rainy weather</label>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="card question-card">
+                <h3>5. How is your daily energy level?</h3>
+                <label class="option-label"><input type="radio" name="q5" value="Vata"> Comes in bursts; quick to start, quick to tire</label>
+                <label class="option-label"><input type="radio" name="q5" value="Pitta"> High, focused, and driven toward goals</label>
+                <label class="option-label"><input type="radio" name="q5" value="Kapha"> Calm, steady, and enduring throughout the day</label>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="card question-card">
+                <h3>6. How is your sleep pattern on most nights?</h3>
+                <label class="option-label"><input type="radio" name="q6" value="Vata"> Light sleep; wake up easily or mind keeps racing</label>
+                <label class="option-label"><input type="radio" name="q6" value="Pitta"> Moderate and sound, though may wake up feeling warm</label>
+                <label class="option-label"><input type="radio" name="q6" value="Kapha"> Deep, heavy, and love sleeping long hours</label>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="card question-card">
+                <h3>7. How do you usually react under stress or pressure?</h3>
+                <label class="option-label"><input type="radio" name="q7" value="Vata"> Feel worried, overwhelmed, or restless</label>
+                <label class="option-label"><input type="radio" name="q7" value="Pitta"> Feel frustrated, impatient, or overly critical</label>
+                <label class="option-label"><input type="radio" name="q7" value="Kapha"> Stay quiet, calm, or withdraw to avoid conflict</label>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="card question-card">
+                <h3>8. How do you learn and remember new things?</h3>
+                <label class="option-label"><input type="radio" name="q8" value="Vata"> Learn very quickly, but also forget quickly</label>
+                <label class="option-label"><input type="radio" name="q8" value="Pitta"> Sharp grasp and strong logical memory</label>
+                <label class="option-label"><input type="radio" name="q8" value="Kapha"> Learn steadily and remember for a very long time</label>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="card question-card">
+                <h3>9. How do you typically walk and speak?</h3>
+                <label class="option-label"><input type="radio" name="q9" value="Vata"> Fast-paced walking and enthusiastic, quick speech</label>
+                <label class="option-label"><input type="radio" name="q9" value="Pitta"> Purposeful stride and clear, direct speech</label>
+                <label class="option-label"><input type="radio" name="q9" value="Kapha"> Relaxed, unhurried pace and soft, calm speech</label>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="card question-card">
+                <h3>10. Which food temperature do you naturally prefer?</h3>
+                <label class="option-label"><input type="radio" name="q10" value="Vata"> Warm soups, herbal tea, and freshly cooked food</label>
+                <label class="option-label"><input type="radio" name="q10" value="Pitta"> Cool drinks, fresh fruits, and refreshing salads</label>
+                <label class="option-label"><input type="radio" name="q10" value="Kapha"> Light, warm, and mildly spiced foods</label>
+            </div>
+
+            <div class="quiz-actions">
+                <button type="submit" class="btn btn-primary">Calculate My Dosha</button>
+                <button type="button" id="resetQuizBtn" class="btn btn-secondary">Reset Answers</button>
+            </div>
+            <p id="quizError" class="error-text" hidden></p>
+        </form>
+
+        <!-- Result Box (Hidden until quiz is submitted) -->
+        <div id="quizResult" class="card result-card" hidden>
+            <span class="pill pill-green">Your Educational Result</span>
+            <h2 id="resultTitle">Dominant Dosha: -</h2>
+            <p id="resultScores" class="score-summary"></p>
+            <p id="resultExplanation"></p>
+            <div class="tip-box" id="resultTip"></div>
+            <p class="disclaimer-inline">
+                <strong>Disclaimer:</strong> This result is for educational awareness of Ayurvedic principles only and is not a medical diagnosis.
+            </p>
+        </div>
+
+        <!-- Recent Saved Results from SQLite -->
+        <div class="recent-results-section">
+            <h2>Recent Saved Results (SQLite Database)</h2>
+            <p class="muted-text">Each quiz submission is saved in <code>ayursutra.db</code> for demonstration.</p>
+            <div class="table-wrapper">
+                <table class="results-table" id="recentResultsTable">
+                    <thead>
+                        <tr>
+                            <th>Learner</th>
+                            <th>Dominant Dosha</th>
+                            <th>Vata</th>
+                            <th>Pitta</th>
+                            <th>Kapha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if recent_results %}
+                            {% for row in recent_results %}
+                            <tr>
+                                <td>{{ row['user_name'] }}</td>
+                                <td><strong>{{ row['dominant_dosha'] }}</strong></td>
+                                <td>{{ row['vata_score'] }}</td>
+                                <td>{{ row['pitta_score'] }}</td>
+                                <td>{{ row['kapha_score'] }}</td>
+                            </tr>
+                            {% endfor %}
+                        {% else %}
+                            <tr id="emptyResultsRow">
+                                <td colspan="5">No quiz results saved yet. Complete the 10 questions above to save one!</td>
+                            </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Medicinal Plants | AyurSutra{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <div class="container">
+        <h1>Traditional Medicinal Plants</h1>
+        <p>
+            Explore {{ plants|length }} traditional Ayurvedic plants stored in our SQLite database,
+            along with their Sanskrit names, traditional uses, and wellness benefits.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <!-- Simple Client-Side Search Filter -->
+        <div class="search-bar-wrap">
+            <label for="plantSearch" class="sr-only">Search medicinal plants</label>
+            <input type="text" id="plantSearch" class="search-input" placeholder="Search by plant name, Sanskrit name, or benefit (e.g., Tulsi, skin, immunity)...">
+        </div>
+
+        <div class="card-grid three-col" id="plantsGrid">
+            {% for plant in plants %}
+            <article class="card plant-card" data-search="{{ (plant['name'] ~ ' ' ~ plant['sanskrit_name'] ~ ' ' ~ plant['dosha_effect'] ~ ' ' ~ plant['traditional_uses'] ~ ' ' ~ plant['benefits']) | lower }}">
+                <img src="{{ url_for('static', filename='images/plants/' ~ plant['image']) }}" alt="{{ plant['name'] }}" class="plant-img">
+                <div class="plant-body">
+                    <span class="pill pill-green">{{ plant['dosha_effect'] }}</span>
+                    <h3>{{ plant['name'] }}</h3>
+                    <p class="plant-meta">
+                        <strong>Sanskrit:</strong> {{ plant['sanskrit_name'] }} &bull;
+                        <em>{{ plant['botanical_name'] }}</em>
+                    </p>
+                    <p><strong>Traditional Uses:</strong> {{ plant['traditional_uses'] }}</p>
+                    <p><strong>Benefits:</strong> {{ plant['benefits'] }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+
+        <p id="noPlantsMsg" class="muted-text center-text" hidden>No medicinal plants matched your search.</p>
+    </div>
+</section>
+{% endblock %}
